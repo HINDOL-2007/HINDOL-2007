@@ -51,11 +51,6 @@
 
 ---
 
-## 🎯 Current Challenge
-
-**100 programs written by myself.** Progress: 93+ / 100. After that: DSA and LeetCode.
-
----
 
 ## 📬 Connect with Me
 
