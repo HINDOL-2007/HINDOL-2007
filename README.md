@@ -7,8 +7,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **B.Tech CSE (Core)**, 1st year, Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex, Kolkata
-- 💻 Learning **C++** step by step: watch the lesson, then solve the problem **alone**, and only ask for hints on errors
-- 🧪 **93+ programs** written by myself so far, and the **100-programs milestone** is close
+- 💻 Finished the full **C++** course , and now learning **DSA in C++**: watch the lesson, then solve the problem **alone**, and only ask for hints on errors
 - 🎯 Goal: master **DSA**, then grow into a strong software engineer (FAANG is the long-term target)
 - 🐉 Training mindset: Goku and Sung Jin-woo, with small improvements every day
 
@@ -34,6 +33,8 @@
 | [Cpp-File-IO-Basics](https://github.com/HINDOL-2007/Cpp-File-IO-Basics) | Reading and writing files in C++ | C++ |
 | [Cpp-STL-Vector-Inventory](https://github.com/HINDOL-2007/Cpp-STL-Vector-Inventory) | Inventory built on `std::vector` | C++ |
 | [oop-palindrome-validator](https://github.com/HINDOL-2007/oop-palindrome-validator) | Class-based palindrome checker with case handling | C++ |
+| [Cpp-Pattern-Printing](https://github.com/HINDOL-2007/Cpp-Pattern-Printing) | 12 star, letter and number patterns with nested loops | C++ |
+| [C-Prime-Number-Checker](https://github.com/HINDOL-2007/C-Prime-Number-Checker) | Prime check with odd divisors up to the square root and early exit | C |
 | [gcd-calculator-cpp](https://github.com/HINDOL-2007/gcd-calculator-cpp) | Euclidean GCD with a custom swap via references | C++ |
 
 ---
@@ -44,13 +45,20 @@
 - ✅ OOP: classes, inheritance, polymorphism, virtual functions, friend functions, static members
 - ✅ File I/O
 - ✅ Templates: function templates, overloading, default template parameters, mixed types
-- 🔄 STL: `vector` done, `map` and `sort` next
+- ✅ C++ course completed, including the STL basics
 - 🔄 Pointers and 2D arrays (in C, for college)
-- ⏳ Data Structures & Algorithms (DSA)
+- 🔄 Data Structures & Algorithms (DSA) in C++ 
 - ⏳ LeetCode practice
 
 ---
 
+## 🎯 Current Challenge
+
+✅ **100 programs written by myself:** reached (111+ so far).
+
+🔄 **Now:** DSA in C++ step by step, solving the practice problems alone before moving to the next lecture.
+
+---
 
 ## 📬 Connect with Me
 
