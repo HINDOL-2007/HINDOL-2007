@@ -1,4 +1,4 @@
-# Hi there, I'm Hindol 👋
+# Hi there, I'm Hindol Paramanick 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+%40+Dr.+Sudhir+Chandra+Sur+Institute;Passionate+C%2B%2B+Learner;Building+one+program+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
 
