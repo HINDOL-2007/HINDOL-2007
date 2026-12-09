@@ -67,7 +67,7 @@
 ## 📬 Connect with Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-HINDOL--2007-181717?style=for-the-badge&logo=github)](https://github.com/HINDOL-2007)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hindol_Paramanick-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/hindol-paramanick)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hindol_Paramanick-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/hindol-paramanick-11b36441b)
 
 ---
 
