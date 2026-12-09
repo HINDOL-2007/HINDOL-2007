@@ -7,7 +7,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **B.Tech CSE (Core)**, 1st year, Dr. Sudhir Chandra Sur Institute of Technology and Sports Complex, Kolkata
-- 💻 Finished the full **C++** course , and now learning **DSA in C++**: watch the lesson, then solve the problem **alone**, and only ask for hints on errors
+- 💻 Finished the full **C++** course, and now learning **DSA in C++**: watch the lesson, then solve the problem **alone**, and only ask for hints on errors
 - 🎯 Goal: master **DSA**, then grow into a strong software engineer (FAANG is the long-term target)
 - 🐉 Training mindset: Goku and Sung Jin-woo, with small improvements every day
 
@@ -29,6 +29,7 @@
 
 | Project | What it shows | Language |
 |---|---|---|
+| [phishing-URL-checker](https://github.com/HINDOL-2007/phishing-URL-checker) | A tool that checks whether a URL looks like a phishing link (my first security-focused project) | Python |
 | [Cpp-RPG-Battle-Simulator](https://github.com/HINDOL-2007/Cpp-RPG-Battle-Simulator) | Text RPG with heroes, difficulty modes, friend functions, static members | C++ |
 | [Cpp-ZFighter-OOP-Capstone](https://github.com/HINDOL-2007/Cpp-ZFighter-OOP-Capstone) | Z-Fighter simulator: multiple and virtual inheritance, pure virtual functions, virtual destructors | C++ |
 | [Console-Bank-System](https://github.com/HINDOL-2007/Console-Bank-System) | Encapsulation, state management, PIN validation | C++ |
@@ -50,8 +51,8 @@
 - ✅ Templates: function templates, overloading, default template parameters, mixed types
 - ✅ C++ course completed, including the STL basics
 - 🔄 Pointers and 2D arrays (in C, for college)
-- 🔄 Data Structures & Algorithms (DSA) in C++ 
-- ⏳ LeetCode practice
+- 🔄 Data Structures & Algorithms (DSA) in C++
+- 🔄 LeetCode practice (started with Reverse String)
 
 ---
 
